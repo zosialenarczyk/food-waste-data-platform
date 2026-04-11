@@ -4,3 +4,13 @@
 
 # Mac OS-specific storage files
 .DS_Store
+
+# setup
+*.egg-info/
+
+# cache
+__pycache__/
+
+# data files
+/data
+/data/**
